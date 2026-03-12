@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hero{
+    height: 100vh;
+    background-image: url("d:\pexels-bia-metidieri-2156623321-34318137.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.contaner h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+.contaner p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+button{
+    padding: 15px 35px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    background: #ff7a00;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s all ease;
+}
+button:hover{
+    background: #e56600;
+}
